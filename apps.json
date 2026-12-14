@@ -1,7 +1,28 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 16:32:40",
+  "updatedAt": "2026-12-14 16:32:49",
   "apps": {
+    "com.simple.ime": {
+      "name": "轻输入法",
+      "package": "com.simple.ime",
+      "versionCode": 157,
+      "versionName": "2.56",
+      "size": 18257793,
+      "sha256": "23b8699d98834cc3af3f36ced657592b1e1893b165fa522511e58921dc7ebeb3",
+      "notes": [
+        "词典不再加载两份（省 76MB 内存）",
+        "上屏学习改成合并写盘",
+        "符号页回字母 121ms -> 4ms",
+        "连打 16 键 2ms"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "ime-v2.56",
+      "asset": "com.simple.ime-2.56.apk",
+      "publishedAt": "2026-12-14 16:13:31",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk"
+    },
     "com.weiqing.weather": {
       "name": "微晴天气",
       "package": "com.weiqing.weather",
@@ -10,15 +31,16 @@
       "size": 190787,
       "sha256": "659e64cba39d15378041a42936781de2234ed135e3cc4d2fdbee3de0e0fc7c14",
       "notes": [
-        "撞车分支测试"
+        "修复桌面小组件刷新",
+        "优化气温曲线渲染"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "com-weiqing-weather-v2.6",
+      "tag": "weather-v2.6",
       "asset": "com.weiqing.weather-2.6.apk",
-      "publishedAt": "2026-12-14 16:32:28",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/com-weiqing-weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237148",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/com-weiqing-weather-v2.6/com.weiqing.weather-2.6.apk"
+      "publishedAt": "2026-12-14 16:32:49",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237169",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk"
     },
     "com.simple.browser": {
       "name": "轻浏览器",
@@ -60,27 +82,6 @@
       "publishedAt": "2026-12-14 16:14:22",
       "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk",
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk"
-    },
-    "com.simple.ime": {
-      "name": "轻输入法",
-      "package": "com.simple.ime",
-      "versionCode": 157,
-      "versionName": "2.56",
-      "size": 18257793,
-      "sha256": "23b8699d98834cc3af3f36ced657592b1e1893b165fa522511e58921dc7ebeb3",
-      "notes": [
-        "词典不再加载两份（省 76MB 内存）",
-        "上屏学习改成合并写盘",
-        "符号页回字母 121ms -> 4ms",
-        "连打 16 键 2ms"
-      ],
-      "force": false,
-      "minSupportedCode": 0,
-      "tag": "ime-v2.56",
-      "asset": "com.simple.ime-2.56.apk",
-      "publishedAt": "2026-12-14 16:13:31",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk"
     },
     "com.doubao.ledger": {
       "name": "小账本",
