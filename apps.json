@@ -1,30 +1,28 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 17:43:41",
+  "updatedAt": "2026-12-14 18:09:49",
   "apps": {
-    "com.simple.ime": {
-      "name": "轻输入法",
-      "package": "com.simple.ime",
-      "versionCode": 186,
-      "versionName": "2.85",
-      "size": 24275227,
-      "sha256": "5e0e2a2e35f7283a7f0671174b42b44936de65cc111806b3b3db6a28cbcf46df",
+    "com.doubao.ledger": {
+      "name": "小账本",
+      "package": "com.doubao.ledger",
+      "versionCode": 13,
+      "versionName": "1.9.3",
+      "size": 1173352,
+      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
       "notes": [
-        "内置更新改走自建 GitHub 清单（apps.json），主镜像→备用镜像→直连自动切换",
-        "检查更新面板重写：地址可留空、失败原因直给、新版先看说明再下",
-        "下载改多地址顺序重试，每地址重新落盘避免字节拼接，最后统一 sha256 校验",
-        "九键切键/首键卡顿优化继续沿用（索引磁盘缓存 + 候选栏量算缓存）"
+        "账单分类细化",
+        "月度统计修正"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "ime-v2.85",
-      "asset": "com.simple.ime-2.85.apk",
-      "publishedAt": "2026-12-14 17:43:41",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.85/com.simple.ime-2.85.apk?v=1797241421",
+      "tag": "ledger-v1.9.3",
+      "asset": "com.doubao.ledger-1.9.3.apk",
+      "publishedAt": "2026-12-14 16:35:54",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354",
       "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.85/com.simple.ime-2.85.apk?v=1797241421"
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354"
       ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.85/com.simple.ime-2.85.apk"
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
     },
     "com.simple.browser": {
       "name": "轻浏览器",
@@ -48,27 +46,27 @@
       ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk"
     },
-    "com.doubao.ledger": {
-      "name": "小账本",
-      "package": "com.doubao.ledger",
-      "versionCode": 13,
-      "versionName": "1.9.3",
-      "size": 1173352,
-      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
+    "com.simple.ime": {
+      "name": "轻输入法",
+      "package": "com.simple.ime",
+      "versionCode": 187,
+      "versionName": "2.86",
+      "size": 24275439,
+      "sha256": "ee7c059b0b170be0a16389591b0f82d6520b73c10f7f1ba18a0916a73258054b",
       "notes": [
-        "账单分类细化",
-        "月度统计修正"
+        "检查更新面板显示清单更新时间（apps.json 的 updatedAt），方便判断镜像有没有缓存旧文件",
+        "这条是验证内置更新链路的小版本"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "ledger-v1.9.3",
-      "asset": "com.doubao.ledger-1.9.3.apk",
-      "publishedAt": "2026-12-14 16:35:54",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354",
+      "tag": "ime-v2.86",
+      "asset": "com.simple.ime-2.86.apk",
+      "publishedAt": "2026-12-14 18:09:49",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk?v=1797242989",
       "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354"
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk?v=1797242989"
       ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk"
     },
     "com.weiqing.weather": {
       "name": "微晴天气",
