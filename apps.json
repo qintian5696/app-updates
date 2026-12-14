@@ -1,50 +1,27 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 18:55:58",
+  "updatedAt": "2026-12-14 19:00:55",
   "apps": {
-    "com.simple.ime": {
-      "name": "轻输入法",
-      "package": "com.simple.ime",
-      "versionCode": 187,
-      "versionName": "2.86",
-      "size": 24275439,
-      "sha256": "ee7c059b0b170be0a16389591b0f82d6520b73c10f7f1ba18a0916a73258054b",
+    "com.weiqing.weather": {
+      "name": "微晴天气",
+      "package": "com.weiqing.weather",
+      "versionCode": 55,
+      "versionName": "5.5",
+      "size": 285030,
+      "sha256": "ab8405bf3817e8a33a0d87eba8334bce833aff26e76e42a92f78d7958f544113",
       "notes": [
-        "检查更新面板显示清单更新时间（apps.json 的 updatedAt），方便判断镜像有没有缓存旧文件",
-        "这条是验证内置更新链路的小版本"
+        "内置更新只留 GitHub 官方源",
+        "下载带进度条与 sha256 校验",
+        "设置页显示更新源和上次检查",
+        "锁定竖屏"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "ime-v2.86",
-      "asset": "com.simple.ime-2.86.apk",
-      "publishedAt": "2026-12-14 18:09:49",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk?v=1797242989",
-      "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk?v=1797242989"
-      ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk"
-    },
-    "com.simple.browser": {
-      "name": "轻浏览器",
-      "package": "com.simple.browser",
-      "versionCode": 98,
-      "versionName": "1.97",
-      "size": 2783164,
-      "sha256": "48f68b4c2b0af47584377090b680be53b3ad8faebb10dc09c7dcfc27242a54e3",
-      "notes": [
-        "修复多标签切换重载",
-        "地址栏支持粘贴直达"
-      ],
-      "force": false,
-      "minSupportedCode": 0,
-      "tag": "browser-v1.97",
-      "asset": "com.simple.browser-1.97.apk",
-      "publishedAt": "2026-12-14 16:34:18",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk?v=1797237258",
-      "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk?v=1797237258"
-      ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk"
+      "tag": "weather-v5.5",
+      "asset": "com.weiqing.weather-5.5.apk",
+      "publishedAt": "2026-12-14 18:55:58",
+      "download": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk"
     },
     "com.doubao.mapapp": {
       "name": "随手地图",
@@ -71,20 +48,42 @@
     "com.hg.zhuiju": {
       "name": "红果追剧",
       "package": "com.hg.zhuiju",
-      "versionCode": 6094,
-      "versionName": "5.49.1",
+      "versionCode": 6095,
+      "versionName": "5.49.2",
       "size": 12784625,
-      "sha256": "33e51460ad2efcda58373468cf051f27e558fc1b0f2935d218a52d4ab172afa8",
+      "sha256": "b8125294f223c73c631e4e8849ad8ec3c69ffad51f4b8c4d6c45320e3e6340e0",
       "notes": [
-        "更新源只保留 GitHub 官方直连：删除 gh-proxy / hk 镜像与局域网兜底",
-        "清单 URL 加时间戳防缓存，发版后立即可见"
+        "更新源只保留 GitHub 官方：清单走 api.github.com，下载只认 github.com Release 直链",
+        "镜像、局域网更新全部移除"
+      ],
+      "force": true,
+      "minSupportedCode": 0,
+      "tag": "zhuiju-v5.49.2",
+      "asset": "com.hg.zhuiju-5.49.2.apk",
+      "publishedAt": "2026-12-14 19:00:55",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/zhuiju-v5.49.2/com.hg.zhuiju-5.49.2.apk"
+    },
+    "com.simple.browser": {
+      "name": "轻浏览器",
+      "package": "com.simple.browser",
+      "versionCode": 98,
+      "versionName": "1.97",
+      "size": 2783164,
+      "sha256": "48f68b4c2b0af47584377090b680be53b3ad8faebb10dc09c7dcfc27242a54e3",
+      "notes": [
+        "修复多标签切换重载",
+        "地址栏支持粘贴直达"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "zhuiju-v5.49.1",
-      "asset": "com.hg.zhuiju-5.49.1.apk",
-      "publishedAt": "2026-12-14 18:30:53",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/zhuiju-v5.49.1/com.hg.zhuiju-5.49.1.apk"
+      "tag": "browser-v1.97",
+      "asset": "com.simple.browser-1.97.apk",
+      "publishedAt": "2026-12-14 16:34:18",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk?v=1797237258",
+      "downloadAlt": [
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk?v=1797237258"
+      ],
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk"
     },
     "com.doubao.ledger": {
       "name": "小账本",
@@ -108,26 +107,27 @@
       ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
     },
-    "com.weiqing.weather": {
-      "name": "微晴天气",
-      "package": "com.weiqing.weather",
-      "versionCode": 55,
-      "versionName": "5.5",
-      "size": 285030,
-      "sha256": "ab8405bf3817e8a33a0d87eba8334bce833aff26e76e42a92f78d7958f544113",
+    "com.simple.ime": {
+      "name": "轻输入法",
+      "package": "com.simple.ime",
+      "versionCode": 187,
+      "versionName": "2.86",
+      "size": 24275439,
+      "sha256": "ee7c059b0b170be0a16389591b0f82d6520b73c10f7f1ba18a0916a73258054b",
       "notes": [
-        "内置更新只留 GitHub 官方源",
-        "下载带进度条与 sha256 校验",
-        "设置页显示更新源和上次检查",
-        "锁定竖屏"
+        "检查更新面板显示清单更新时间（apps.json 的 updatedAt），方便判断镜像有没有缓存旧文件",
+        "这条是验证内置更新链路的小版本"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "weather-v5.5",
-      "asset": "com.weiqing.weather-5.5.apk",
-      "publishedAt": "2026-12-14 18:55:58",
-      "download": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk"
+      "tag": "ime-v2.86",
+      "asset": "com.simple.ime-2.86.apk",
+      "publishedAt": "2026-12-14 18:09:49",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk?v=1797242989",
+      "downloadAlt": [
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk?v=1797242989"
+      ],
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk"
     }
   }
 }
