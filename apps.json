@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 16:35:43",
+  "updatedAt": "2026-12-14 16:35:54",
   "apps": {
     "com.simple.ime": {
       "name": "轻输入法",
@@ -76,17 +76,18 @@
       "size": 1173352,
       "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
       "notes": [
-        "首页新增「日常账本」标题栏",
-        "月统计汇总卡改深绿渐变白字",
-        "日历接入真实农历",
-        "底栏改为悬浮胶囊"
+        "账单分类细化",
+        "月度统计修正"
       ],
       "force": false,
       "minSupportedCode": 0,
       "tag": "ledger-v1.9.3",
       "asset": "com.doubao.ledger-1.9.3.apk",
-      "publishedAt": "2026-12-14 16:12:44",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk",
+      "publishedAt": "2026-12-14 16:35:54",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354",
+      "downloadAlt": [
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354"
+      ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
     },
     "com.weiqing.weather": {
