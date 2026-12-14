@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 18:30:53",
+  "updatedAt": "2026-12-14 18:55:58",
   "apps": {
     "com.simple.ime": {
       "name": "轻输入法",
@@ -111,24 +111,23 @@
     "com.weiqing.weather": {
       "name": "微晴天气",
       "package": "com.weiqing.weather",
-      "versionCode": 17,
-      "versionName": "2.6",
-      "size": 190787,
-      "sha256": "659e64cba39d15378041a42936781de2234ed135e3cc4d2fdbee3de0e0fc7c14",
+      "versionCode": 55,
+      "versionName": "5.5",
+      "size": 285030,
+      "sha256": "ab8405bf3817e8a33a0d87eba8334bce833aff26e76e42a92f78d7958f544113",
       "notes": [
-        "修复桌面小组件刷新",
-        "优化气温曲线渲染"
+        "内置更新只留 GitHub 官方源",
+        "下载带进度条与 sha256 校验",
+        "设置页显示更新源和上次检查",
+        "锁定竖屏"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "weather-v2.6",
-      "asset": "com.weiqing.weather-2.6.apk",
-      "publishedAt": "2026-12-14 16:36:02",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237362",
-      "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237362"
-      ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk"
+      "tag": "weather-v5.5",
+      "asset": "com.weiqing.weather-5.5.apk",
+      "publishedAt": "2026-12-14 18:55:58",
+      "download": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk"
     }
   }
 }
