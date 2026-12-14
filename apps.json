@@ -1,28 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 16:13:31",
+  "updatedAt": "2026-12-14 16:14:22",
   "apps": {
-    "com.doubao.ledger": {
-      "name": "小账本",
-      "package": "com.doubao.ledger",
-      "versionCode": 13,
-      "versionName": "1.9.3",
-      "size": 1173352,
-      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
-      "notes": [
-        "首页新增「日常账本」标题栏",
-        "月统计汇总卡改深绿渐变白字",
-        "日历接入真实农历",
-        "底栏改为悬浮胶囊"
-      ],
-      "force": false,
-      "minSupportedCode": 0,
-      "tag": "ledger-v1.9.3",
-      "asset": "com.doubao.ledger-1.9.3.apk",
-      "publishedAt": "2026-12-14 16:12:44",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
-    },
     "com.simple.ime": {
       "name": "轻输入法",
       "package": "com.simple.ime",
@@ -44,6 +23,26 @@
       "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk",
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk"
     },
+    "com.doubao.mapapp": {
+      "name": "随手地图",
+      "package": "com.doubao.mapapp",
+      "versionCode": 92,
+      "versionName": "8.9.6",
+      "size": 42511415,
+      "sha256": "116253a17fd49e3d8a9d536e0c0230f9aef92831e2055e8e9e0983c2e463e4dc",
+      "notes": [
+        "修复安装包结构：classes.dex 放回 APK 根目录，解决「安装包无效」",
+        "工具箱支持自由排序",
+        "常用工具自动取排序后前 6 个"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "mapapp-v8.9.6",
+      "asset": "com.doubao.mapapp-8.9.6.apk",
+      "publishedAt": "2026-12-14 16:14:22",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk"
+    },
     "com.simple.browser": {
       "name": "轻浏览器",
       "package": "com.simple.browser",
@@ -64,6 +63,27 @@
       "publishedAt": "2026-12-14 16:13:06",
       "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk",
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk"
+    },
+    "com.doubao.ledger": {
+      "name": "小账本",
+      "package": "com.doubao.ledger",
+      "versionCode": 13,
+      "versionName": "1.9.3",
+      "size": 1173352,
+      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
+      "notes": [
+        "首页新增「日常账本」标题栏",
+        "月统计汇总卡改深绿渐变白字",
+        "日历接入真实农历",
+        "底栏改为悬浮胶囊"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "ledger-v1.9.3",
+      "asset": "com.doubao.ledger-1.9.3.apk",
+      "publishedAt": "2026-12-14 16:12:44",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
     }
   }
 }
