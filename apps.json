@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 16:35:54",
+  "updatedAt": "2026-12-14 16:36:02",
   "apps": {
     "com.simple.ime": {
       "name": "轻输入法",
@@ -105,8 +105,11 @@
       "minSupportedCode": 0,
       "tag": "weather-v2.6",
       "asset": "com.weiqing.weather-2.6.apk",
-      "publishedAt": "2026-12-14 16:32:49",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237169",
+      "publishedAt": "2026-12-14 16:36:02",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237362",
+      "downloadAlt": [
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237362"
+      ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk"
     }
   }
