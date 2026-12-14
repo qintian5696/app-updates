@@ -1,27 +1,28 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 19:00:55",
+  "updatedAt": "2026-12-14 19:26:42",
   "apps": {
-    "com.weiqing.weather": {
-      "name": "微晴天气",
-      "package": "com.weiqing.weather",
-      "versionCode": 55,
-      "versionName": "5.5",
-      "size": 285030,
-      "sha256": "ab8405bf3817e8a33a0d87eba8334bce833aff26e76e42a92f78d7958f544113",
+    "com.doubao.ledger": {
+      "name": "小账本",
+      "package": "com.doubao.ledger",
+      "versionCode": 13,
+      "versionName": "1.9.3",
+      "size": 1173352,
+      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
       "notes": [
-        "内置更新只留 GitHub 官方源",
-        "下载带进度条与 sha256 校验",
-        "设置页显示更新源和上次检查",
-        "锁定竖屏"
+        "账单分类细化",
+        "月度统计修正"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "weather-v5.5",
-      "asset": "com.weiqing.weather-5.5.apk",
-      "publishedAt": "2026-12-14 18:55:58",
-      "download": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk"
+      "tag": "ledger-v1.9.3",
+      "asset": "com.doubao.ledger-1.9.3.apk",
+      "publishedAt": "2026-12-14 16:35:54",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354",
+      "downloadAlt": [
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354"
+      ],
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
     },
     "com.doubao.mapapp": {
       "name": "随手地图",
@@ -45,23 +46,24 @@
       ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk"
     },
-    "com.hg.zhuiju": {
-      "name": "红果追剧",
-      "package": "com.hg.zhuiju",
-      "versionCode": 6095,
-      "versionName": "5.49.2",
-      "size": 12784625,
-      "sha256": "b8125294f223c73c631e4e8849ad8ec3c69ffad51f4b8c4d6c45320e3e6340e0",
+    "com.simple.ime": {
+      "name": "轻输入法",
+      "package": "com.simple.ime",
+      "versionCode": 189,
+      "versionName": "2.88",
+      "size": 24275251,
+      "sha256": "70578ca77eb125afd123a50ce7c29a09f7147f4ab9655c27ecdd0f0cc665379c",
       "notes": [
-        "更新源只保留 GitHub 官方：清单走 api.github.com，下载只认 github.com Release 直链",
-        "镜像、局域网更新全部移除"
+        "内置更新只走 GitHub 官方域名：清单 raw.githubusercontent.com、包 downloadDirect，第三方镜像与局域网源全部移除",
+        "面板显示清单更新时间",
+        "4G 可查可下"
       ],
-      "force": true,
+      "force": false,
       "minSupportedCode": 0,
-      "tag": "zhuiju-v5.49.2",
-      "asset": "com.hg.zhuiju-5.49.2.apk",
-      "publishedAt": "2026-12-14 19:00:55",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/zhuiju-v5.49.2/com.hg.zhuiju-5.49.2.apk"
+      "tag": "ime-v2.88",
+      "asset": "com.simple.ime-2.88.apk",
+      "publishedAt": "2026-12-14 19:26:42",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.88/com.simple.ime-2.88.apk"
     },
     "com.simple.browser": {
       "name": "轻浏览器",
@@ -85,49 +87,44 @@
       ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk"
     },
-    "com.doubao.ledger": {
-      "name": "小账本",
-      "package": "com.doubao.ledger",
-      "versionCode": 13,
-      "versionName": "1.9.3",
-      "size": 1173352,
-      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
+    "com.weiqing.weather": {
+      "name": "微晴天气",
+      "package": "com.weiqing.weather",
+      "versionCode": 55,
+      "versionName": "5.5",
+      "size": 285030,
+      "sha256": "ab8405bf3817e8a33a0d87eba8334bce833aff26e76e42a92f78d7958f544113",
       "notes": [
-        "账单分类细化",
-        "月度统计修正"
+        "内置更新只留 GitHub 官方源",
+        "下载带进度条与 sha256 校验",
+        "设置页显示更新源和上次检查",
+        "锁定竖屏"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "ledger-v1.9.3",
-      "asset": "com.doubao.ledger-1.9.3.apk",
-      "publishedAt": "2026-12-14 16:35:54",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354",
-      "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354"
-      ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
+      "tag": "weather-v5.5",
+      "asset": "com.weiqing.weather-5.5.apk",
+      "publishedAt": "2026-12-14 18:55:58",
+      "download": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v5.5/com.weiqing.weather-5.5.apk"
     },
-    "com.simple.ime": {
-      "name": "轻输入法",
-      "package": "com.simple.ime",
-      "versionCode": 187,
-      "versionName": "2.86",
-      "size": 24275439,
-      "sha256": "ee7c059b0b170be0a16389591b0f82d6520b73c10f7f1ba18a0916a73258054b",
+    "com.hg.zhuiju": {
+      "name": "红果追剧",
+      "package": "com.hg.zhuiju",
+      "versionCode": 6095,
+      "versionName": "5.49.2",
+      "size": 12784625,
+      "sha256": "b8125294f223c73c631e4e8849ad8ec3c69ffad51f4b8c4d6c45320e3e6340e0",
       "notes": [
-        "检查更新面板显示清单更新时间（apps.json 的 updatedAt），方便判断镜像有没有缓存旧文件",
-        "这条是验证内置更新链路的小版本"
+        "更新源只保留 GitHub 官方：清单走 api.github.com，下载只认 github.com Release 直链",
+        "镜像、局域网更新全部移除"
       ],
-      "force": false,
+      "force": true,
       "minSupportedCode": 0,
-      "tag": "ime-v2.86",
-      "asset": "com.simple.ime-2.86.apk",
-      "publishedAt": "2026-12-14 18:09:49",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk?v=1797242989",
-      "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk?v=1797242989"
-      ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk"
+      "tag": "zhuiju-v5.49.2",
+      "asset": "com.hg.zhuiju-5.49.2.apk",
+      "publishedAt": "2026-12-14 19:00:55",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/zhuiju-v5.49.2/com.hg.zhuiju-5.49.2.apk"
     }
   }
 }
