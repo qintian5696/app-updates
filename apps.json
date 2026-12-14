@@ -1,50 +1,30 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 16:36:02",
+  "updatedAt": "2026-12-14 17:43:41",
   "apps": {
     "com.simple.ime": {
       "name": "轻输入法",
       "package": "com.simple.ime",
-      "versionCode": 157,
-      "versionName": "2.56",
-      "size": 18257793,
-      "sha256": "23b8699d98834cc3af3f36ced657592b1e1893b165fa522511e58921dc7ebeb3",
+      "versionCode": 186,
+      "versionName": "2.85",
+      "size": 24275227,
+      "sha256": "5e0e2a2e35f7283a7f0671174b42b44936de65cc111806b3b3db6a28cbcf46df",
       "notes": [
-        "整句混拼解码准确率提升",
-        "词库加载优化"
+        "内置更新改走自建 GitHub 清单（apps.json），主镜像→备用镜像→直连自动切换",
+        "检查更新面板重写：地址可留空、失败原因直给、新版先看说明再下",
+        "下载改多地址顺序重试，每地址重新落盘避免字节拼接，最后统一 sha256 校验",
+        "九键切键/首键卡顿优化继续沿用（索引磁盘缓存 + 候选栏量算缓存）"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "ime-v2.56",
-      "asset": "com.simple.ime-2.56.apk",
-      "publishedAt": "2026-12-14 16:35:01",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk?v=1797237301",
+      "tag": "ime-v2.85",
+      "asset": "com.simple.ime-2.85.apk",
+      "publishedAt": "2026-12-14 17:43:41",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.85/com.simple.ime-2.85.apk?v=1797241421",
       "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk?v=1797237301"
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.85/com.simple.ime-2.85.apk?v=1797241421"
       ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk"
-    },
-    "com.doubao.mapapp": {
-      "name": "随手地图",
-      "package": "com.doubao.mapapp",
-      "versionCode": 92,
-      "versionName": "8.9.6",
-      "size": 42511415,
-      "sha256": "116253a17fd49e3d8a9d536e0c0230f9aef92831e2055e8e9e0983c2e463e4dc",
-      "notes": [
-        "北斗定位修复",
-        "矢量底图加载优化"
-      ],
-      "force": false,
-      "minSupportedCode": 0,
-      "tag": "mapapp-v8.9.6",
-      "asset": "com.doubao.mapapp-8.9.6.apk",
-      "publishedAt": "2026-12-14 16:35:43",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk?v=1797237343",
-      "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk?v=1797237343"
-      ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk"
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.85/com.simple.ime-2.85.apk"
     },
     "com.simple.browser": {
       "name": "轻浏览器",
@@ -111,6 +91,28 @@
         "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237362"
       ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk"
+    },
+    "com.doubao.mapapp": {
+      "name": "随手地图",
+      "package": "com.doubao.mapapp",
+      "versionCode": 92,
+      "versionName": "8.9.6",
+      "size": 42511415,
+      "sha256": "116253a17fd49e3d8a9d536e0c0230f9aef92831e2055e8e9e0983c2e463e4dc",
+      "notes": [
+        "北斗定位修复",
+        "矢量底图加载优化"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "mapapp-v8.9.6",
+      "asset": "com.doubao.mapapp-8.9.6.apk",
+      "publishedAt": "2026-12-14 16:35:43",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk?v=1797237343",
+      "downloadAlt": [
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk?v=1797237343"
+      ],
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk"
     }
   }
 }
