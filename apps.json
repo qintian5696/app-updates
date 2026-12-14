@@ -1,51 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 18:09:49",
+  "updatedAt": "2026-12-14 18:15:52",
   "apps": {
-    "com.doubao.ledger": {
-      "name": "小账本",
-      "package": "com.doubao.ledger",
-      "versionCode": 13,
-      "versionName": "1.9.3",
-      "size": 1173352,
-      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
-      "notes": [
-        "账单分类细化",
-        "月度统计修正"
-      ],
-      "force": false,
-      "minSupportedCode": 0,
-      "tag": "ledger-v1.9.3",
-      "asset": "com.doubao.ledger-1.9.3.apk",
-      "publishedAt": "2026-12-14 16:35:54",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354",
-      "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354"
-      ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
-    },
-    "com.simple.browser": {
-      "name": "轻浏览器",
-      "package": "com.simple.browser",
-      "versionCode": 98,
-      "versionName": "1.97",
-      "size": 2783164,
-      "sha256": "48f68b4c2b0af47584377090b680be53b3ad8faebb10dc09c7dcfc27242a54e3",
-      "notes": [
-        "修复多标签切换重载",
-        "地址栏支持粘贴直达"
-      ],
-      "force": false,
-      "minSupportedCode": 0,
-      "tag": "browser-v1.97",
-      "asset": "com.simple.browser-1.97.apk",
-      "publishedAt": "2026-12-14 16:34:18",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk?v=1797237258",
-      "downloadAlt": [
-        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk?v=1797237258"
-      ],
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk"
-    },
     "com.simple.ime": {
       "name": "轻输入法",
       "package": "com.simple.ime",
@@ -67,6 +23,28 @@
         "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk?v=1797242989"
       ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.86/com.simple.ime-2.86.apk"
+    },
+    "com.doubao.ledger": {
+      "name": "小账本",
+      "package": "com.doubao.ledger",
+      "versionCode": 13,
+      "versionName": "1.9.3",
+      "size": 1173352,
+      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
+      "notes": [
+        "账单分类细化",
+        "月度统计修正"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "ledger-v1.9.3",
+      "asset": "com.doubao.ledger-1.9.3.apk",
+      "publishedAt": "2026-12-14 16:35:54",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354",
+      "downloadAlt": [
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk?v=1797237354"
+      ],
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
     },
     "com.weiqing.weather": {
       "name": "微晴天气",
@@ -90,6 +68,28 @@
       ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/weather-v2.6/com.weiqing.weather-2.6.apk"
     },
+    "com.simple.browser": {
+      "name": "轻浏览器",
+      "package": "com.simple.browser",
+      "versionCode": 98,
+      "versionName": "1.97",
+      "size": 2783164,
+      "sha256": "48f68b4c2b0af47584377090b680be53b3ad8faebb10dc09c7dcfc27242a54e3",
+      "notes": [
+        "修复多标签切换重载",
+        "地址栏支持粘贴直达"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "browser-v1.97",
+      "asset": "com.simple.browser-1.97.apk",
+      "publishedAt": "2026-12-14 16:34:18",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk?v=1797237258",
+      "downloadAlt": [
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk?v=1797237258"
+      ],
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk"
+    },
     "com.doubao.mapapp": {
       "name": "随手地图",
       "package": "com.doubao.mapapp",
@@ -111,6 +111,28 @@
         "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk?v=1797237343"
       ],
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk"
+    },
+    "com.hg.zhuiju": {
+      "name": "红果追剧",
+      "package": "com.hg.zhuiju",
+      "versionCode": 6093,
+      "versionName": "5.49.0",
+      "size": 12784625,
+      "sha256": "16b164c12550b1113e51332ae832cf30442e8867e6e33d23082a3f05e9ebb548",
+      "notes": [
+        "内置更新上线：GitHub 清单检查、镜像下载、进度条、安装权限引导",
+        "移除局域网更新"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "zhuiju-v5.49.0",
+      "asset": "com.hg.zhuiju-5.49.0.apk",
+      "publishedAt": "2026-12-14 18:15:52",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/zhuiju-v5.49.0/com.hg.zhuiju-5.49.0.apk?v=1797243352",
+      "downloadAlt": [
+        "https://hk.gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/zhuiju-v5.49.0/com.hg.zhuiju-5.49.0.apk?v=1797243352"
+      ],
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/zhuiju-v5.49.0/com.hg.zhuiju-5.49.0.apk"
     }
   }
 }
