@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 16:32:28",
+  "updatedAt": "2026-12-14 16:32:40",
   "apps": {
+    "com.weiqing.weather": {
+      "name": "微晴天气",
+      "package": "com.weiqing.weather",
+      "versionCode": 17,
+      "versionName": "2.6",
+      "size": 190787,
+      "sha256": "659e64cba39d15378041a42936781de2234ed135e3cc4d2fdbee3de0e0fc7c14",
+      "notes": [
+        "撞车分支测试"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "com-weiqing-weather-v2.6",
+      "asset": "com.weiqing.weather-2.6.apk",
+      "publishedAt": "2026-12-14 16:32:28",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/com-weiqing-weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237148",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/com-weiqing-weather-v2.6/com.weiqing.weather-2.6.apk"
+    },
     "com.simple.browser": {
       "name": "轻浏览器",
       "package": "com.simple.browser",
@@ -43,27 +61,6 @@
       "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk",
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/mapapp-v8.9.6/com.doubao.mapapp-8.9.6.apk"
     },
-    "com.doubao.ledger": {
-      "name": "小账本",
-      "package": "com.doubao.ledger",
-      "versionCode": 13,
-      "versionName": "1.9.3",
-      "size": 1173352,
-      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
-      "notes": [
-        "首页新增「日常账本」标题栏",
-        "月统计汇总卡改深绿渐变白字",
-        "日历接入真实农历",
-        "底栏改为悬浮胶囊"
-      ],
-      "force": false,
-      "minSupportedCode": 0,
-      "tag": "ledger-v1.9.3",
-      "asset": "com.doubao.ledger-1.9.3.apk",
-      "publishedAt": "2026-12-14 16:12:44",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
-    },
     "com.simple.ime": {
       "name": "轻输入法",
       "package": "com.simple.ime",
@@ -85,36 +82,26 @@
       "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk",
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk"
     },
-    "com.fake.weather": {
-      "name": "假测试",
-      "package": "com.fake.weather",
-      "versionCode": 1,
-      "versionName": "0.1",
-      "size": 1,
-      "sha256": "x",
-      "notes": [],
-      "force": false,
-      "tag": "x",
-      "asset": "x",
-      "download": "x"
-    },
-    "com.weiqing.weather": {
-      "name": "微晴天气",
-      "package": "com.weiqing.weather",
-      "versionCode": 17,
-      "versionName": "2.6",
-      "size": 190787,
-      "sha256": "659e64cba39d15378041a42936781de2234ed135e3cc4d2fdbee3de0e0fc7c14",
+    "com.doubao.ledger": {
+      "name": "小账本",
+      "package": "com.doubao.ledger",
+      "versionCode": 13,
+      "versionName": "1.9.3",
+      "size": 1173352,
+      "sha256": "636e62f2b368ae02d39141acdf88390c6dc3899981df5eac18de3da0986eaf46",
       "notes": [
-        "撞车分支测试"
+        "首页新增「日常账本」标题栏",
+        "月统计汇总卡改深绿渐变白字",
+        "日历接入真实农历",
+        "底栏改为悬浮胶囊"
       ],
       "force": false,
       "minSupportedCode": 0,
-      "tag": "com-weiqing-weather-v2.6",
-      "asset": "com.weiqing.weather-2.6.apk",
-      "publishedAt": "2026-12-14 16:32:28",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/com-weiqing-weather-v2.6/com.weiqing.weather-2.6.apk?v=1797237148",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/com-weiqing-weather-v2.6/com.weiqing.weather-2.6.apk"
+      "tag": "ledger-v1.9.3",
+      "asset": "com.doubao.ledger-1.9.3.apk",
+      "publishedAt": "2026-12-14 16:12:44",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
     }
   }
 }
