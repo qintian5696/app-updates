@@ -1,28 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14 16:13:06",
+  "updatedAt": "2026-12-14 16:13:31",
   "apps": {
-    "com.simple.browser": {
-      "name": "轻浏览器",
-      "package": "com.simple.browser",
-      "versionCode": 98,
-      "versionName": "1.97",
-      "size": 2783164,
-      "sha256": "48f68b4c2b0af47584377090b680be53b3ad8faebb10dc09c7dcfc27242a54e3",
-      "notes": [
-        "竖屏视频不再把控制条顶出屏幕",
-        "音频轨对所有 m4s 线路生效",
-        "网络自动重试不再抢片",
-        "全屏拖进度时控制条不自动收"
-      ],
-      "force": false,
-      "minSupportedCode": 0,
-      "tag": "browser-v1.97",
-      "asset": "com.simple.browser-1.97.apk",
-      "publishedAt": "2026-12-14 16:13:06",
-      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk",
-      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk"
-    },
     "com.doubao.ledger": {
       "name": "小账本",
       "package": "com.doubao.ledger",
@@ -43,6 +22,48 @@
       "publishedAt": "2026-12-14 16:12:44",
       "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk",
       "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ledger-v1.9.3/com.doubao.ledger-1.9.3.apk"
+    },
+    "com.simple.ime": {
+      "name": "轻输入法",
+      "package": "com.simple.ime",
+      "versionCode": 157,
+      "versionName": "2.56",
+      "size": 18257793,
+      "sha256": "23b8699d98834cc3af3f36ced657592b1e1893b165fa522511e58921dc7ebeb3",
+      "notes": [
+        "词典不再加载两份（省 76MB 内存）",
+        "上屏学习改成合并写盘",
+        "符号页回字母 121ms -> 4ms",
+        "连打 16 键 2ms"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "ime-v2.56",
+      "asset": "com.simple.ime-2.56.apk",
+      "publishedAt": "2026-12-14 16:13:31",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/ime-v2.56/com.simple.ime-2.56.apk"
+    },
+    "com.simple.browser": {
+      "name": "轻浏览器",
+      "package": "com.simple.browser",
+      "versionCode": 98,
+      "versionName": "1.97",
+      "size": 2783164,
+      "sha256": "48f68b4c2b0af47584377090b680be53b3ad8faebb10dc09c7dcfc27242a54e3",
+      "notes": [
+        "竖屏视频不再把控制条顶出屏幕",
+        "音频轨对所有 m4s 线路生效",
+        "网络自动重试不再抢片",
+        "全屏拖进度时控制条不自动收"
+      ],
+      "force": false,
+      "minSupportedCode": 0,
+      "tag": "browser-v1.97",
+      "asset": "com.simple.browser-1.97.apk",
+      "publishedAt": "2026-12-14 16:13:06",
+      "download": "https://gh-proxy.com/https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk",
+      "downloadDirect": "https://github.com/qintian5696/app-updates/releases/download/browser-v1.97/com.simple.browser-1.97.apk"
     }
   }
 }
